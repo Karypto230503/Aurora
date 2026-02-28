@@ -1,0 +1,28 @@
+{
+  "name": "aurora-server",
+  "version": "1.0.0",
+  "description": "REST API backend for Aurora — a credit-based learning platform",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "NODE_ENV=development nodemon --ignore data/* src/index.js",
+    "start": "node src/index.js",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "aurora",
+    "learning-platform",
+    "credit-bank"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "pdfkit": "^0.17.2",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
